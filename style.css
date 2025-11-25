@@ -1,0 +1,142 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    border-radius: 0%;
+    box-sizing: border-box;
+}
+
+body {
+  background-attachment: fixed;
+}
+
+body{
+    background-image: url('background.png');
+    background-size: cover;
+
+}
+
+.container{
+    background-color: #ffff;
+  width: 500px;
+  padding: 2rem;
+  margin:50px auto;
+  border-radius: 20px;
+}
+
+form{
+  margin: 2rem;
+}
+
+.title-register{
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+  padding: 5px;
+}
+
+.title-login{
+  font-size: 30px;
+  font-weight: bold;
+  text-align: center;
+  padding: 5px;
+}
+
+input{
+  color:inherit;
+  font: inherit;
+  width: 100%;
+  background-color: transparent;
+  border: none;
+  border-bottom: 1px solid #757575;
+}
+
+.input{
+  padding: 1px 0;
+  position: relative;
+}
+
+input:focus{
+  background-color: transparent;
+  outline: transparent;
+  border-bottom: 2px solid rgb(207, 139, 37);
+}
+
+input::placeholder{
+  color: transparent;
+}
+
+label{
+  color: #757575;
+  position: relative;
+  top: -20px;
+  cursor: auto;
+  transition: all 0.3s ease;
+}
+
+input:focus~label,
+input:not(:placeholder-shown) ~ label{
+ font-size: 12px;
+ top: -40px;
+ color: rgb(83, 169, 209);
+}
+
+.recover{
+  text-align: center;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.recover a{
+  text-decoration: none;
+  color: rgb(83, 169, 209);
+}
+
+.recover a:hover{
+  text-decoration: underline;
+  color: rgb(83, 102, 209);
+  transition: 0.4s;
+}
+
+.btn{
+  font-size: 16px;
+  padding: 10px;
+  border-radius: 5px;
+  outline: none;
+  border: none;
+  width: 100%;
+  background: rgb(207, 139, 37);
+  color: white;
+  transition: 0.4s;
+}
+
+.btn:hover{
+  background:rgb(238, 169, 78) ;
+  border-bottom: 2px solid rgb(238, 169, 78);
+}
+
+.links{
+  color: #757575;
+  display: flex;
+  justify-content: space-around;
+  padding: 0 50px;
+}
+
+button{
+  color: rgb(83, 169, 209);
+  border: none;
+  background-color: transparent;
+  font-weight: bold;
+  font-size: 15px;
+}
+
+button:hover{
+  color:rgb(83, 102, 209) ;
+  transition: 0.4s;
+  text-decoration: underline;
+}
+
+body{
+    background-image: url('backdrop2.jpg');
+    background-size: cover;
+
+}
